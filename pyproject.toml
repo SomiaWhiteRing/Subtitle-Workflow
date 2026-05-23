@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-workflow"
+version = "0.1.0"
+description = "下载 YouTube 字幕并整理成适合翻译的 SRT。"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pysbd>=0.3.4",
+    "spacy>=3.8",
+    "yt-dlp>=2025.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+subtitle-workflow = "subtitle_workflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
