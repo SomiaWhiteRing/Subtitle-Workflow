@@ -1,0 +1,1072 @@
+[
+  {
+    "src": "Lessons in Love",
+    "dst": "Lessons in Love",
+    "info": "作品/平台。游戏标题；专有名词，保持英文。"
+  },
+  {
+    "src": "Lessons In Love",
+    "dst": "Lessons in Love",
+    "info": "作品/平台。游戏标题的大小写变体；统一保持 Lessons in Love。 规范写法：Lessons in Love。 译前替换建议：大小写变体；统一游戏标题写法。"
+  },
+  {
+    "src": "LiL",
+    "dst": "LiL",
+    "info": "作品/平台。Lessons in Love 的缩写；保持英文缩写。"
+  },
+  {
+    "src": "Selebus",
+    "dst": "Selebus",
+    "info": "作品/平台。游戏开发者名；字幕里可能被 ASR 误识别为 Celabus/Celibus/Selus。"
+  },
+  {
+    "src": "DJNOSTYLE",
+    "dst": "DJNOSTYLE",
+    "info": "作品/平台。Selebus 的别名；保持英文。"
+  },
+  {
+    "src": "Nothing is Beautiful",
+    "dst": "Nothing is Beautiful",
+    "info": "作品/平台。Selebus 其他项目名；保持英文。"
+  },
+  {
+    "src": "Grow Old. Then Die.",
+    "dst": "Grow Old. Then Die.",
+    "info": "作品/平台。Selebus 其他项目名；保持英文。"
+  },
+  {
+    "src": "Lessons in Dove",
+    "dst": "Lessons in Dove",
+    "info": "作品/平台。Selebus 相关作品名；保持英文。"
+  },
+  {
+    "src": "The Legend of the Huggy Boy",
+    "dst": "The Legend of the Huggy Boy",
+    "info": "作品/平台。Lessons in Love 修改版/相关项目名；保持英文。"
+  },
+  {
+    "src": "SubscribeStar",
+    "dst": "SubscribeStar",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "Patreon",
+    "dst": "Patreon",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "Game Jolt",
+    "dst": "Game Jolt",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "Gamejolt",
+    "dst": "Game Jolt",
+    "info": "作品/平台。平台名；保持英文。 规范写法：Game Jolt。 译前替换建议：平台名规范拼写。"
+  },
+  {
+    "src": "itch.io",
+    "dst": "itch.io",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "F95",
+    "dst": "F95",
+    "info": "作品/平台。论坛/社区简称；保持英文。"
+  },
+  {
+    "src": "Discord",
+    "dst": "Discord",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "YouTube",
+    "dst": "YouTube",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "Steam",
+    "dst": "Steam",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "RenPy",
+    "dst": "Ren'Py",
+    "info": "作品/平台。视觉小说引擎名；保持英文。 规范写法：Ren'Py。 译前替换建议：视觉小说引擎名规范拼写。"
+  },
+  {
+    "src": "Ren'Py",
+    "dst": "Ren'Py",
+    "info": "作品/平台。视觉小说引擎名变体；保持英文。"
+  },
+  {
+    "src": "Celabus",
+    "dst": "Selebus",
+    "info": "ASR修正/保留。ASR 误识别；应统一为开发者名 Selebus。 译前替换建议：开发者名 ASR 误识别。"
+  },
+  {
+    "src": "Celibus",
+    "dst": "Selebus",
+    "info": "ASR修正/保留。ASR 误识别；应统一为开发者名 Selebus。 译前替换建议：开发者名 ASR 误识别。"
+  },
+  {
+    "src": "Selus",
+    "dst": "Selebus",
+    "info": "ASR修正/保留。ASR 误识别；应统一为开发者名 Selebus。 译前替换建议：开发者名 ASR 误识别。"
+  },
+  {
+    "src": "Lessons and Love",
+    "dst": "Lessons in Love",
+    "info": "ASR修正/保留。ASR 误识别；应统一为游戏标题 Lessons in Love。 译前替换建议：ASR 将 in 误听为 and；统一为游戏标题。"
+  },
+  {
+    "src": "Lessons Love",
+    "dst": "Lessons in Love",
+    "info": "ASR修正/保留。ASR 误识别；应统一为游戏标题 Lessons in Love。 译前替换建议：ASR 漏掉 in；统一为游戏标题。"
+  },
+  {
+    "src": "Sensei",
+    "dst": "Sensei",
+    "info": "角色。主角称呼/角色名；保持 Sensei，不译成“老师”，避免和普通 teacher 混淆。"
+  },
+  {
+    "src": "Ami Arakawa",
+    "dst": "Ami Arakawa",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Ami",
+    "dst": "Ami",
+    "info": "角色。Ami Arakawa 的名；保持英文。"
+  },
+  {
+    "src": "Ammy",
+    "dst": "Ami",
+    "info": "角色。Ami 的 ASR/口语误写；按语境统一为 Ami。 译前替换建议：Ami 的 ASR/口语误写。"
+  },
+  {
+    "src": "Amy",
+    "dst": "Ami",
+    "info": "角色。Ami 的 ASR 误写；按语境统一为 Ami。 译前替换建议：Ami 的 ASR 误写。"
+  },
+  {
+    "src": "Amy's",
+    "dst": "Ami's",
+    "info": "角色/ASR修正。Ami 所有格的 ASR 误写；统一为 Ami's。 译前替换建议：Ami 所有格的 ASR 误写。"
+  },
+  {
+    "src": "Ayane Amamiya",
+    "dst": "Ayane Amamiya",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Ayane",
+    "dst": "Ayane",
+    "info": "角色。Ayane Amamiya 的名；保持英文。"
+  },
+  {
+    "src": "Ayanne",
+    "dst": "Ayane",
+    "info": "角色。Ayane 的 ASR 误写；统一为 Ayane。 译前替换建议：Ayane 的 ASR 误写。"
+  },
+  {
+    "src": "Chika Chosokabe",
+    "dst": "Chika Chosokabe",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Chika",
+    "dst": "Chika",
+    "info": "角色。Chika Chosokabe 的名；保持英文。"
+  },
+  {
+    "src": "Chica",
+    "dst": "Chika",
+    "info": "角色。Chika 的 ASR 误写；统一为 Chika。 译前替换建议：Chika 的 ASR 误写。"
+  },
+  {
+    "src": "Futaba Fukuyama",
+    "dst": "Futaba Fukuyama",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Futaba",
+    "dst": "Futaba",
+    "info": "角色。Futaba Fukuyama 的名；保持英文。"
+  },
+  {
+    "src": "Makoto Miyamura",
+    "dst": "Makoto Miyamura",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Makoto",
+    "dst": "Makoto",
+    "info": "角色。Makoto Miyamura 的名；保持英文。"
+  },
+  {
+    "src": "Maya Makinami",
+    "dst": "Maya Makinami",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Maya",
+    "dst": "Maya",
+    "info": "角色。Maya Makinami 的名；保持英文。"
+  },
+  {
+    "src": "Miku Maruyama",
+    "dst": "Miku Maruyama",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Miku",
+    "dst": "Miku",
+    "info": "角色。Miku Maruyama 的名；保持英文。"
+  },
+  {
+    "src": "Rin Rokuhara",
+    "dst": "Rin Rokuhara",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Rin",
+    "dst": "Rin",
+    "info": "角色。Rin Rokuhara 的名；保持英文。"
+  },
+  {
+    "src": "Sana Sakakibara",
+    "dst": "Sana Sakakibara",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Sana",
+    "dst": "Sana",
+    "info": "角色。Sana Sakakibara 的名；保持英文。"
+  },
+  {
+    "src": "Yumi Yamaguchi",
+    "dst": "Yumi Yamaguchi",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Yumi",
+    "dst": "Yumi",
+    "info": "角色。Yumi Yamaguchi 的名；保持英文。"
+  },
+  {
+    "src": "Molly MacCormack",
+    "dst": "Molly MacCormack",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Molly",
+    "dst": "Molly",
+    "info": "角色。Molly MacCormack 的名；保持英文。"
+  },
+  {
+    "src": "Tsuneyo Tojo",
+    "dst": "Tsuneyo Tojo",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Tsuneyo",
+    "dst": "Tsuneyo",
+    "info": "角色。Tsuneyo Tojo 的名；保持英文。"
+  },
+  {
+    "src": "Io Ichimonji",
+    "dst": "Io Ichimonji",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Io",
+    "dst": "Io",
+    "info": "角色。Io Ichimonji 的名；保持英文。"
+  },
+  {
+    "src": "Uta Ushibori",
+    "dst": "Uta Ushibori",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Uta",
+    "dst": "Uta",
+    "info": "角色。Uta Ushibori 的名；保持英文。"
+  },
+  {
+    "src": "Noriko Nakayama",
+    "dst": "Noriko Nakayama",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Noriko",
+    "dst": "Noriko",
+    "info": "角色。Noriko Nakayama 的名；保持英文。"
+  },
+  {
+    "src": "Kirin Kanda",
+    "dst": "Kirin Kanda",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Kirin",
+    "dst": "Kirin",
+    "info": "角色。Kirin Kanda 的名；保持英文。"
+  },
+  {
+    "src": "Nodoka Nagasawa",
+    "dst": "Nodoka Nagasawa",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Nodoka",
+    "dst": "Nodoka",
+    "info": "角色。Nodoka Nagasawa 的名；保持英文。"
+  },
+  {
+    "src": "Otoha Okakura",
+    "dst": "Otoha Okakura",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Otoha",
+    "dst": "Otoha",
+    "info": "角色。Otoha Okakura 的名；保持英文。"
+  },
+  {
+    "src": "Touka Tsukioka",
+    "dst": "Touka Tsukioka",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Touka",
+    "dst": "Touka",
+    "info": "角色。Touka Tsukioka 的名；保持英文。"
+  },
+  {
+    "src": "Yasu Yasui",
+    "dst": "Yasu Yasui",
+    "info": "角色。主线角色全名；保持英文。"
+  },
+  {
+    "src": "Yasu",
+    "dst": "Yasu",
+    "info": "角色。Yasu Yasui 的名；保持英文。"
+  },
+  {
+    "src": "Sara Sakakibara",
+    "dst": "Sara Sakakibara",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Sara",
+    "dst": "Sara",
+    "info": "角色。Sara Sakakibara 的名；保持英文。"
+  },
+  {
+    "src": "Haruka Hamasaki",
+    "dst": "Haruka Hamasaki",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Haruka",
+    "dst": "Haruka",
+    "info": "角色。Haruka Hamasaki 的名；保持英文。"
+  },
+  {
+    "src": "Kaori Kadowaki",
+    "dst": "Kaori Kadowaki",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Kaori",
+    "dst": "Kaori",
+    "info": "角色。Kaori Kadowaki 的名；保持英文。"
+  },
+  {
+    "src": "Chinami Chosokabe",
+    "dst": "Chinami Chosokabe",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Chinami",
+    "dst": "Chinami",
+    "info": "角色。Chinami Chosokabe 的名；保持英文。"
+  },
+  {
+    "src": "Karin Kanda",
+    "dst": "Karin Kanda",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Karin",
+    "dst": "Karin",
+    "info": "角色。Karin Kanda 的名；保持英文。"
+  },
+  {
+    "src": "Maki Miyamura",
+    "dst": "Maki Miyamura",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Maki",
+    "dst": "Maki",
+    "info": "角色。Maki Miyamura 的名；保持英文。"
+  },
+  {
+    "src": "Yuki Yamaguchi",
+    "dst": "Yuki Yamaguchi",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Yuki",
+    "dst": "Yuki",
+    "info": "角色。Yuki Yamaguchi 的名；保持英文。"
+  },
+  {
+    "src": "Niki Nakayama",
+    "dst": "Niki Nakayama",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Niki",
+    "dst": "Niki",
+    "info": "角色。Niki Nakayama 的名；保持英文。"
+  },
+  {
+    "src": "Wakana Watabe",
+    "dst": "Wakana Watabe",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Wakana",
+    "dst": "Wakana",
+    "info": "角色。Wakana Watabe 的名；保持英文。"
+  },
+  {
+    "src": "Osako Osaka",
+    "dst": "Osako Osaka",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Osako",
+    "dst": "Osako",
+    "info": "角色。Osako Osaka 的名；保持英文。"
+  },
+  {
+    "src": "Tsubasa Tsukioka",
+    "dst": "Tsubasa Tsukioka",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Tsubasa",
+    "dst": "Tsubasa",
+    "info": "角色。Tsubasa Tsukioka 的名；保持英文。"
+  },
+  {
+    "src": "Tsukasa Tsukioka",
+    "dst": "Tsukasa Tsukioka",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Tsukasa",
+    "dst": "Tsukasa",
+    "info": "角色。Tsukasa Tsukioka 的名；保持英文。"
+  },
+  {
+    "src": "Imani Imai",
+    "dst": "Imani Imai",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Imani",
+    "dst": "Imani",
+    "info": "角色。Imani Imai 的名；保持英文。"
+  },
+  {
+    "src": "Rika Rokuhara",
+    "dst": "Rika Rokuhara",
+    "info": "角色。配角全名；保持英文。"
+  },
+  {
+    "src": "Rika",
+    "dst": "Rika",
+    "info": "角色。Rika Rokuhara 的名；保持英文。"
+  },
+  {
+    "src": "Nao-chan",
+    "dst": "Nao-chan",
+    "info": "角色。配角称呼；保持英文含 honorific。"
+  },
+  {
+    "src": "Kumon-mi",
+    "dst": "Kumon-mi",
+    "info": "设定/地点。游戏城镇名；保持英文。"
+  },
+  {
+    "src": "Kumon-Mi",
+    "dst": "Kumon-mi",
+    "info": "设定/地点。Kumon-mi 的大小写变体；统一保持 Kumon-mi。 规范写法：Kumon-mi。 译前替换建议：Kumon-mi 的大小写变体。"
+  },
+  {
+    "src": "Kumon-mi High",
+    "dst": "Kumon-mi High",
+    "info": "设定/地点。学校名；保持英文。"
+  },
+  {
+    "src": "Kumon-Mi High",
+    "dst": "Kumon-mi High",
+    "info": "设定/地点。学校名大小写变体；统一保持 Kumon-mi High。 规范写法：Kumon-mi High。 译前替换建议：Kumon-mi High 的大小写变体。"
+  },
+  {
+    "src": "Kumon-mi Academy",
+    "dst": "Kumon-mi Academy",
+    "info": "设定/地点。学校/机构名；保持英文。"
+  },
+  {
+    "src": "Kumon-Mi Academy",
+    "dst": "Kumon-mi Academy",
+    "info": "设定/地点。学校/机构名大小写变体；统一保持 Kumon-mi Academy。 规范写法：Kumon-mi Academy。"
+  },
+  {
+    "src": "Kuman Mi",
+    "dst": "Kumon-mi",
+    "info": "ASR修正/保留。ASR 误识别；统一为 Kumon-mi。 译前替换建议：Kumon-mi 的 ASR 误识别。"
+  },
+  {
+    "src": "Kumani",
+    "dst": "Kumon-mi",
+    "info": "ASR修正/保留。ASR 误识别；统一为 Kumon-mi。 译前替换建议：Kumon-mi 的 ASR 误识别。"
+  },
+  {
+    "src": "Main Cast",
+    "dst": "Main Cast",
+    "info": "设定/术语。游戏内/维基分类；保持英文或按上下文译为主线角色。"
+  },
+  {
+    "src": "Side Cast",
+    "dst": "Side Cast",
+    "info": "设定/术语。游戏内/维基分类；保持英文或按上下文译为配角。"
+  },
+  {
+    "src": "Main Story",
+    "dst": "Main Story",
+    "info": "设定/术语。游戏系统/维基分类；保持英文或按上下文译为主线剧情。"
+  },
+  {
+    "src": "Generic Events",
+    "dst": "Generic Events",
+    "info": "设定/术语。游戏系统名；保持英文，必要时后接“通用事件”。"
+  },
+  {
+    "src": "Happy Events",
+    "dst": "Happy Events",
+    "info": "设定/术语。游戏系统/事件类别；保持英文。"
+  },
+  {
+    "src": "Affection Points",
+    "dst": "Affection Points",
+    "info": "设定/术语。游戏数值名；保持英文，必要时后接“好感点”。"
+  },
+  {
+    "src": "Lust Points",
+    "dst": "Lust Points",
+    "info": "设定/术语。游戏数值名；保持英文，必要时后接“欲望点”。"
+  },
+  {
+    "src": "Reset",
+    "dst": "Reset",
+    "info": "设定/术语。游戏核心概念；单数保持英文，避免误译为普通“重置”。"
+  },
+  {
+    "src": "Resets",
+    "dst": "Resets",
+    "info": "设定/术语。游戏核心概念；复数保持英文，避免误译为普通“重置”。"
+  },
+  {
+    "src": "Apocalypse",
+    "dst": "Apocalypse",
+    "info": "设定/术语。游戏核心事件概念；保持英文，必要时译为“Apocalypse 事件”。"
+  },
+  {
+    "src": "End of the World",
+    "dst": "End of the World",
+    "info": "设定/术语。游戏核心事件概念；专名语境保持英文。"
+  },
+  {
+    "src": "Rooftop Apocalypse Club",
+    "dst": "Rooftop Apocalypse Club",
+    "info": "设定/术语。游戏内小团体/称呼；保持英文。"
+  },
+  {
+    "src": "Rooftop Apocalypse Squad",
+    "dst": "Rooftop Apocalypse Squad",
+    "info": "设定/术语。游戏内小团体/称呼；保持英文。"
+  },
+  {
+    "src": "Old District",
+    "dst": "Old District",
+    "info": "设定/地点。游戏地点；保持英文。"
+  },
+  {
+    "src": "Manga Club",
+    "dst": "Manga Club",
+    "info": "设定/术语。社团名；保持英文或译为“Manga Club”。"
+  },
+  {
+    "src": "Soccer Club",
+    "dst": "Soccer Club",
+    "info": "设定/术语。社团名；保持英文或译为“Soccer Club”。"
+  },
+  {
+    "src": "Maid Cafe",
+    "dst": "Maid Cafe",
+    "info": "设定/术语。地点/职业语境；保持英文或译为“女仆咖啡厅”，按句子自然度。"
+  },
+  {
+    "src": "Headpat system",
+    "dst": "Headpat system",
+    "info": "设定/术语。游戏系统/玩笑奖励；保持英文。"
+  },
+  {
+    "src": "Head-pat mechanic",
+    "dst": "Head-pat mechanic",
+    "info": "设定/术语。游戏系统/玩笑奖励；保持英文。"
+  },
+  {
+    "src": "QOL",
+    "dst": "QOL",
+    "info": "通用缩写。quality-of-life 缩写；保持英文。"
+  },
+  {
+    "src": "DLC",
+    "dst": "DLC",
+    "info": "通用缩写。游戏术语；保持英文。"
+  },
+  {
+    "src": "ARG",
+    "dst": "ARG",
+    "info": "通用缩写。游戏/网络叙事术语；保持英文。"
+  },
+  {
+    "src": "UI",
+    "dst": "UI",
+    "info": "通用缩写。界面术语；保持英文。"
+  },
+  {
+    "src": "GUI",
+    "dst": "GUI",
+    "info": "通用缩写。界面术语；保持英文。"
+  },
+  {
+    "src": "VN",
+    "dst": "VN",
+    "info": "通用缩写。visual novel 缩写；保持英文。"
+  },
+  {
+    "src": "VNs",
+    "dst": "VNs",
+    "info": "通用缩写。visual novels 缩写复数；保持英文。"
+  },
+  {
+    "src": "visual novel",
+    "dst": "视觉小说",
+    "info": "通用术语。通用类型词；建议译为“视觉小说”。"
+  },
+  {
+    "src": "visual novels",
+    "dst": "视觉小说",
+    "info": "通用术语。通用类型词；建议译为“视觉小说”。"
+  },
+  {
+    "src": "dating sim",
+    "dst": "恋爱模拟",
+    "info": "通用术语。通用类型词；建议译为“恋爱模拟”。"
+  },
+  {
+    "src": "dating sims",
+    "dst": "恋爱模拟",
+    "info": "通用术语。通用类型词；建议译为“恋爱模拟”。"
+  },
+  {
+    "src": "eroge",
+    "dst": "成人游戏",
+    "info": "通用术语。类型词；建议译为“成人游戏/美少女成人游戏”，按上下文。"
+  },
+  {
+    "src": "isekai",
+    "dst": "异世界",
+    "info": "通用术语。类型词；建议译为“异世界”。"
+  },
+  {
+    "src": "sundere",
+    "dst": "傲娇",
+    "info": "通用术语。tsundere 的 ASR/拼写变体；建议译为“傲娇”。"
+  },
+  {
+    "src": "tsundere",
+    "dst": "傲娇",
+    "info": "通用术语。类型词；建议译为“傲娇”。"
+  },
+  {
+    "src": "DDLC",
+    "dst": "DDLC",
+    "info": "外部作品。Doki Doki Literature Club! 缩写。"
+  },
+  {
+    "src": "Doki Doki Literature Club!",
+    "dst": "《心跳文学部！》",
+    "info": "外部作品。通行中文译名《心跳文学部！》。"
+  },
+  {
+    "src": "Dokyoki Literature Club",
+    "dst": "Doki Doki Literature Club!",
+    "info": "ASR修正/保留。ASR 误识别；统一为 Doki Doki Literature Club!。 译前替换建议：Doki Doki Literature Club! 的 ASR 误识别。"
+  },
+  {
+    "src": "Deltarune",
+    "dst": "Deltarune",
+    "info": "外部作品。"
+  },
+  {
+    "src": "Deltaroon",
+    "dst": "Deltarune",
+    "info": "ASR修正/保留。ASR 误识别；统一为 Deltarune。 译前替换建议：Deltarune 的 ASR 误识别。"
+  },
+  {
+    "src": "Rick and Morty",
+    "dst": "《瑞克和莫蒂》",
+    "info": "外部作品。通行中文译名《瑞克和莫蒂》。"
+  },
+  {
+    "src": "Deadpool",
+    "dst": "死侍",
+    "info": "外部角色/作品。通行中文译名死侍。"
+  },
+  {
+    "src": "Shrek",
+    "dst": "《怪物史莱克》",
+    "info": "外部作品/角色。通行中文译名《怪物史莱克》。"
+  },
+  {
+    "src": "DreamWorks Animation",
+    "dst": "梦工厂动画",
+    "info": "外部公司。通行中文译名梦工厂动画。"
+  },
+  {
+    "src": "Jesus Christ",
+    "dst": "天啊",
+    "info": "表达。宗教/口语表达；可译为“天啊/老天”，不是角色名，按语气处理。"
+  },
+  {
+    "src": "Happy Ami",
+    "dst": "Happy Ami",
+    "info": "角色。Other Characters 名称；保持英文。"
+  },
+  {
+    "src": "Hope",
+    "dst": "Hope",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "John",
+    "dst": "John",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "Noodles",
+    "dst": "Noodles",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "Pareidolia",
+    "dst": "Pareidolia",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "Plants",
+    "dst": "Plants",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "Teacher",
+    "dst": "Teacher",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "Todd the Chicken",
+    "dst": "Todd the Chicken",
+    "info": "角色。Other Characters 名称；保持英文。"
+  },
+  {
+    "src": "Onund, God of the Hole",
+    "dst": "Onund, God of the Hole",
+    "info": "角色。Other Characters 名称；保持英文。"
+  },
+  {
+    "src": "Gossamer, God of Torment",
+    "dst": "Gossamer, God of Torment",
+    "info": "角色。Other Characters 名称；保持英文。"
+  },
+  {
+    "src": "Shiori",
+    "dst": "Shiori",
+    "info": "角色。Other Characters 名称；保持英文。"
+  },
+  {
+    "src": "Angels",
+    "dst": "Angels",
+    "info": "角色。Other Characters 名称；专名语境保持英文。"
+  },
+  {
+    "src": "Lessons\nin Love",
+    "dst": "Lessons in Love",
+    "info": "ASR修正/译前替换。字幕换行导致的标题断裂；统一为游戏标题。"
+  },
+  {
+    "src": "Celabus'",
+    "dst": "Selebus'",
+    "info": "ASR修正/译前替换。开发者名所有格 ASR 误识别。"
+  },
+  {
+    "src": "Celibus'",
+    "dst": "Selebus'",
+    "info": "ASR修正/译前替换。开发者名所有格 ASR 误识别。"
+  },
+  {
+    "src": "Ammy's",
+    "dst": "Ami's",
+    "info": "ASR修正/译前替换。Ami 所有格的 ASR/口语误写。"
+  },
+  {
+    "src": "Ayan",
+    "dst": "Ayane",
+    "info": "ASR修正/译前替换。Ayane 被截断的 ASR 误写；字幕中见于 “Ayan and Ami”。"
+  },
+  {
+    "src": "Chica's",
+    "dst": "Chika's",
+    "info": "ASR修正/译前替换。Chika 所有格的 ASR 误写。"
+  },
+  {
+    "src": "Kumon Mi",
+    "dst": "Kumon-mi",
+    "info": "ASR修正/译前替换。Kumon-mi 的无连字符变体。"
+  },
+  {
+    "src": "Kumon Mi High",
+    "dst": "Kumon-mi High",
+    "info": "ASR修正/译前替换。Kumon-mi High 的无连字符变体。"
+  },
+  {
+    "src": "Doki Doki Literature Club",
+    "dst": "Doki Doki Literature Club!",
+    "info": "ASR修正/译前替换。作品名补全感叹号。"
+  },
+  {
+    "src": "Kidopet",
+    "dst": "KinitoPET",
+    "info": "ASR修正/译前替换。KinitoPET 的 ASR 误识别；视频中作为类比作品。"
+  },
+  {
+    "src": "Sayori",
+    "dst": "纱世里",
+    "info": "外部作品角色。Doki Doki Literature Club! 角色；通行译名纱世里。"
+  },
+  {
+    "src": "Sori",
+    "dst": "Sayori",
+    "info": "ASR修正/译前替换。Sayori 的 ASR 误识别；字幕上下文为 cheerful childhood friend / character file。"
+  },
+  {
+    "src": "Ren Py",
+    "dst": "Ren'Py",
+    "info": "ASR修正/译前替换。视觉小说引擎名 ASR/空格变体。"
+  },
+  {
+    "src": "Subscribestar",
+    "dst": "SubscribeStar",
+    "info": "ASR修正/译前替换。平台名规范大小写。"
+  },
+  {
+    "src": "Patrion",
+    "dst": "Patreon",
+    "info": "ASR修正/译前替换。Patreon 的 ASR 误识别。"
+  },
+  {
+    "src": "dold background realization",
+    "dst": "cold background realization",
+    "info": "ASR修正/译前替换。ASR/转写错误；语境为 “cold background realization”。"
+  },
+  {
+    "src": "herm dating sim",
+    "dst": "harem dating sim",
+    "info": "ASR修正/译前替换。ASR 漏音；语境为 harem dating sim。"
+  },
+  {
+    "src": "harum",
+    "dst": "harem",
+    "info": "ASR修正/译前替换。harem 的 ASR 误识别。"
+  },
+  {
+    "src": "goon maxing",
+    "dst": "goonmaxing",
+    "info": "ASR修正/译前替换。网络词写法统一；按上下文可译为粗俗自慰梗。"
+  },
+  {
+    "src": "teer",
+    "dst": "teacher",
+    "info": "ASR修正/译前替换。teacher 被截断的 ASR 误识别。"
+  },
+  {
+    "src": "uncle/teer",
+    "dst": "uncle/teacher",
+    "info": "ASR修正/译前替换。uncle/teacher 被截断的 ASR 误识别。"
+  },
+  {
+    "src": "teacheder",
+    "dst": "teacher",
+    "info": "ASR修正/译前替换。teacher 的 ASR 误识别。"
+  },
+  {
+    "src": "Monika",
+    "dst": "Monika",
+    "info": "外部作品角色。Doki Doki Literature Club! 角色。"
+  },
+  {
+    "src": "Dan Salvato",
+    "dst": "Dan Salvato",
+    "info": "外部作者。Doki Doki Literature Club! 作者。"
+  },
+  {
+    "src": "MiSide",
+    "dst": "《米塔》",
+    "info": "外部作品。通行中文译名《米塔》。"
+  },
+  {
+    "src": "KinitoPET",
+    "dst": "《KinitoPET》",
+    "info": "外部作品。暂无高度统一中文译名，保留原名并加书名号。"
+  },
+  {
+    "src": "The Song of Saya",
+    "dst": "《沙耶之歌》",
+    "info": "外部作品。Saya no Uta 英文标题；通行中文译名《沙耶之歌》。"
+  },
+  {
+    "src": "Saya no Uta",
+    "dst": "《沙耶之歌》",
+    "info": "外部作品。通行中文译名《沙耶之歌》。"
+  },
+  {
+    "src": "Maggot Baits",
+    "dst": "《Maggot Baits》",
+    "info": "外部作品。暂无高度统一中文译名，保留原名并加书名号。"
+  },
+  {
+    "src": "Mogeko Castle",
+    "dst": "《Mogeko Castle》",
+    "info": "外部作品。未找到稳定通行中文译名，保留原题并加书名号。"
+  },
+  {
+    "src": "Ko-fi",
+    "dst": "Ko-fi",
+    "info": "外部平台。平台名通常保留原文。"
+  },
+  {
+    "src": "BYN",
+    "dst": "BYN",
+    "info": "设定/术语。视频中指代 BYN dream sequence；保持英文缩写。"
+  },
+  {
+    "src": "loli",
+    "dst": "萝莉",
+    "info": "通用术语。敏感内容术语；按上下文译为“萝莉”。"
+  },
+  {
+    "src": "coomers",
+    "dst": "色情成瘾者",
+    "info": "网络词。按上下文译为“色情成瘾者/黄油受众”。"
+  },
+  {
+    "src": "gooner",
+    "dst": "色情成瘾者",
+    "info": "网络词。按上下文译为“色情成瘾者”。"
+  },
+  {
+    "src": "goonette",
+    "dst": "女性色情成瘾者",
+    "info": "网络词。gooner 的女性化说法。"
+  },
+  {
+    "src": "gyaru",
+    "dst": "辣妹",
+    "info": "日式流行文化术语；按上下文译为“辣妹”。"
+  },
+  {
+    "src": "meta horror",
+    "dst": "meta恐怖",
+    "info": "类型词。按上下文译为“meta恐怖”。"
+  },
+  {
+    "src": "fanservice",
+    "dst": "粉丝服务",
+    "info": "通用术语。按上下文译为“粉丝服务/卖福利”。"
+  },
+  {
+    "src": "not safe for work",
+    "dst": "NSFW",
+    "info": "通用术语。可译为“不宜在工作场合观看”，字幕中可保留 NSFW。"
+  },
+  {
+    "src": "Cooking Companions",
+    "dst": "《Cooking Companions》",
+    "info": "外部作品。暂无高度统一中文译名，保留原名并加书名号。"
+  },
+  {
+    "src": "Needy Streamer Overload",
+    "dst": "《主播女孩重度依赖》",
+    "info": "外部作品。Steam/中文圈常用译名《主播女孩重度依赖》。"
+  },
+  {
+    "src": "Homestuck",
+    "dst": "《Homestuck》",
+    "info": "外部作品。中文语境通常保留原名。"
+  },
+  {
+    "src": "Vivy Pop",
+    "dst": "VivziePop",
+    "info": "外部创作者名。字幕 ASR 写作 Vivy Pop；规范为 VivziePop。"
+  },
+  {
+    "src": "VivziePop",
+    "dst": "VivziePop",
+    "info": "外部创作者名。通常保留原名。"
+  },
+  {
+    "src": "Euphoria",
+    "dst": "《euphoria》",
+    "info": "外部作品。视觉小说标题通常保留拉丁字母并加书名号。"
+  },
+  {
+    "src": "Black Souls",
+    "dst": "《Black Souls》",
+    "info": "外部作品。暂无高度统一中文译名，保留原名并加书名号。"
+  },
+  {
+    "src": "Google",
+    "dst": "Google",
+    "info": "外部平台/公司。通常保留原文。"
+  },
+  {
+    "src": "Tik Tok",
+    "dst": "TikTok",
+    "info": "外部平台。规范写法 TikTok。"
+  },
+  {
+    "src": "Reddit",
+    "dst": "Reddit",
+    "info": "外部平台。通常保留原文。"
+  }
+]

@@ -1,0 +1,216 @@
+﻿src,dst,info
+Lessons in Love,Lessons in Love,作品/平台。游戏标题；专有名词，保持英文。
+Lessons In Love,Lessons in Love,作品/平台。游戏标题的大小写变体；统一保持 Lessons in Love。 规范写法：Lessons in Love。 译前替换建议：大小写变体；统一游戏标题写法。
+LiL,LiL,作品/平台。Lessons in Love 的缩写；保持英文缩写。
+Selebus,Selebus,作品/平台。游戏开发者名；字幕里可能被 ASR 误识别为 Celabus/Celibus/Selus。
+DJNOSTYLE,DJNOSTYLE,作品/平台。Selebus 的别名；保持英文。
+Nothing is Beautiful,Nothing is Beautiful,作品/平台。Selebus 其他项目名；保持英文。
+Grow Old. Then Die.,Grow Old. Then Die.,作品/平台。Selebus 其他项目名；保持英文。
+Lessons in Dove,Lessons in Dove,作品/平台。Selebus 相关作品名；保持英文。
+The Legend of the Huggy Boy,The Legend of the Huggy Boy,作品/平台。Lessons in Love 修改版/相关项目名；保持英文。
+SubscribeStar,SubscribeStar,外部平台。平台名通常保留原文。
+Patreon,Patreon,外部平台。平台名通常保留原文。
+Game Jolt,Game Jolt,外部平台。平台名通常保留原文。
+Gamejolt,Game Jolt,作品/平台。平台名；保持英文。 规范写法：Game Jolt。 译前替换建议：平台名规范拼写。
+itch.io,itch.io,外部平台。平台名通常保留原文。
+F95,F95,作品/平台。论坛/社区简称；保持英文。
+Discord,Discord,外部平台。平台名通常保留原文。
+YouTube,YouTube,外部平台。平台名通常保留原文。
+Steam,Steam,外部平台。平台名通常保留原文。
+RenPy,Ren'Py,作品/平台。视觉小说引擎名；保持英文。 规范写法：Ren'Py。 译前替换建议：视觉小说引擎名规范拼写。
+Ren'Py,Ren'Py,作品/平台。视觉小说引擎名变体；保持英文。
+Celabus,Selebus,ASR修正/保留。ASR 误识别；应统一为开发者名 Selebus。 译前替换建议：开发者名 ASR 误识别。
+Celibus,Selebus,ASR修正/保留。ASR 误识别；应统一为开发者名 Selebus。 译前替换建议：开发者名 ASR 误识别。
+Selus,Selebus,ASR修正/保留。ASR 误识别；应统一为开发者名 Selebus。 译前替换建议：开发者名 ASR 误识别。
+Lessons and Love,Lessons in Love,ASR修正/保留。ASR 误识别；应统一为游戏标题 Lessons in Love。 译前替换建议：ASR 将 in 误听为 and；统一为游戏标题。
+Lessons Love,Lessons in Love,ASR修正/保留。ASR 误识别；应统一为游戏标题 Lessons in Love。 译前替换建议：ASR 漏掉 in；统一为游戏标题。
+Sensei,Sensei,角色。主角称呼/角色名；保持 Sensei，不译成“老师”，避免和普通 teacher 混淆。
+Ami Arakawa,Ami Arakawa,角色。主线角色全名；保持英文。
+Ami,Ami,角色。Ami Arakawa 的名；保持英文。
+Ammy,Ami,角色。Ami 的 ASR/口语误写；按语境统一为 Ami。 译前替换建议：Ami 的 ASR/口语误写。
+Amy,Ami,角色。Ami 的 ASR 误写；按语境统一为 Ami。 译前替换建议：Ami 的 ASR 误写。
+Amy's,Ami's,角色/ASR修正。Ami 所有格的 ASR 误写；统一为 Ami's。 译前替换建议：Ami 所有格的 ASR 误写。
+Ayane Amamiya,Ayane Amamiya,角色。主线角色全名；保持英文。
+Ayane,Ayane,角色。Ayane Amamiya 的名；保持英文。
+Ayanne,Ayane,角色。Ayane 的 ASR 误写；统一为 Ayane。 译前替换建议：Ayane 的 ASR 误写。
+Chika Chosokabe,Chika Chosokabe,角色。主线角色全名；保持英文。
+Chika,Chika,角色。Chika Chosokabe 的名；保持英文。
+Chica,Chika,角色。Chika 的 ASR 误写；统一为 Chika。 译前替换建议：Chika 的 ASR 误写。
+Futaba Fukuyama,Futaba Fukuyama,角色。主线角色全名；保持英文。
+Futaba,Futaba,角色。Futaba Fukuyama 的名；保持英文。
+Makoto Miyamura,Makoto Miyamura,角色。主线角色全名；保持英文。
+Makoto,Makoto,角色。Makoto Miyamura 的名；保持英文。
+Maya Makinami,Maya Makinami,角色。主线角色全名；保持英文。
+Maya,Maya,角色。Maya Makinami 的名；保持英文。
+Miku Maruyama,Miku Maruyama,角色。主线角色全名；保持英文。
+Miku,Miku,角色。Miku Maruyama 的名；保持英文。
+Rin Rokuhara,Rin Rokuhara,角色。主线角色全名；保持英文。
+Rin,Rin,角色。Rin Rokuhara 的名；保持英文。
+Sana Sakakibara,Sana Sakakibara,角色。主线角色全名；保持英文。
+Sana,Sana,角色。Sana Sakakibara 的名；保持英文。
+Yumi Yamaguchi,Yumi Yamaguchi,角色。主线角色全名；保持英文。
+Yumi,Yumi,角色。Yumi Yamaguchi 的名；保持英文。
+Molly MacCormack,Molly MacCormack,角色。主线角色全名；保持英文。
+Molly,Molly,角色。Molly MacCormack 的名；保持英文。
+Tsuneyo Tojo,Tsuneyo Tojo,角色。主线角色全名；保持英文。
+Tsuneyo,Tsuneyo,角色。Tsuneyo Tojo 的名；保持英文。
+Io Ichimonji,Io Ichimonji,角色。主线角色全名；保持英文。
+Io,Io,角色。Io Ichimonji 的名；保持英文。
+Uta Ushibori,Uta Ushibori,角色。主线角色全名；保持英文。
+Uta,Uta,角色。Uta Ushibori 的名；保持英文。
+Noriko Nakayama,Noriko Nakayama,角色。主线角色全名；保持英文。
+Noriko,Noriko,角色。Noriko Nakayama 的名；保持英文。
+Kirin Kanda,Kirin Kanda,角色。主线角色全名；保持英文。
+Kirin,Kirin,角色。Kirin Kanda 的名；保持英文。
+Nodoka Nagasawa,Nodoka Nagasawa,角色。主线角色全名；保持英文。
+Nodoka,Nodoka,角色。Nodoka Nagasawa 的名；保持英文。
+Otoha Okakura,Otoha Okakura,角色。主线角色全名；保持英文。
+Otoha,Otoha,角色。Otoha Okakura 的名；保持英文。
+Touka Tsukioka,Touka Tsukioka,角色。主线角色全名；保持英文。
+Touka,Touka,角色。Touka Tsukioka 的名；保持英文。
+Yasu Yasui,Yasu Yasui,角色。主线角色全名；保持英文。
+Yasu,Yasu,角色。Yasu Yasui 的名；保持英文。
+Sara Sakakibara,Sara Sakakibara,角色。配角全名；保持英文。
+Sara,Sara,角色。Sara Sakakibara 的名；保持英文。
+Haruka Hamasaki,Haruka Hamasaki,角色。配角全名；保持英文。
+Haruka,Haruka,角色。Haruka Hamasaki 的名；保持英文。
+Kaori Kadowaki,Kaori Kadowaki,角色。配角全名；保持英文。
+Kaori,Kaori,角色。Kaori Kadowaki 的名；保持英文。
+Chinami Chosokabe,Chinami Chosokabe,角色。配角全名；保持英文。
+Chinami,Chinami,角色。Chinami Chosokabe 的名；保持英文。
+Karin Kanda,Karin Kanda,角色。配角全名；保持英文。
+Karin,Karin,角色。Karin Kanda 的名；保持英文。
+Maki Miyamura,Maki Miyamura,角色。配角全名；保持英文。
+Maki,Maki,角色。Maki Miyamura 的名；保持英文。
+Yuki Yamaguchi,Yuki Yamaguchi,角色。配角全名；保持英文。
+Yuki,Yuki,角色。Yuki Yamaguchi 的名；保持英文。
+Niki Nakayama,Niki Nakayama,角色。配角全名；保持英文。
+Niki,Niki,角色。Niki Nakayama 的名；保持英文。
+Wakana Watabe,Wakana Watabe,角色。配角全名；保持英文。
+Wakana,Wakana,角色。Wakana Watabe 的名；保持英文。
+Osako Osaka,Osako Osaka,角色。配角全名；保持英文。
+Osako,Osako,角色。Osako Osaka 的名；保持英文。
+Tsubasa Tsukioka,Tsubasa Tsukioka,角色。配角全名；保持英文。
+Tsubasa,Tsubasa,角色。Tsubasa Tsukioka 的名；保持英文。
+Tsukasa Tsukioka,Tsukasa Tsukioka,角色。配角全名；保持英文。
+Tsukasa,Tsukasa,角色。Tsukasa Tsukioka 的名；保持英文。
+Imani Imai,Imani Imai,角色。配角全名；保持英文。
+Imani,Imani,角色。Imani Imai 的名；保持英文。
+Rika Rokuhara,Rika Rokuhara,角色。配角全名；保持英文。
+Rika,Rika,角色。Rika Rokuhara 的名；保持英文。
+Nao-chan,Nao-chan,角色。配角称呼；保持英文含 honorific。
+Kumon-mi,Kumon-mi,设定/地点。游戏城镇名；保持英文。
+Kumon-Mi,Kumon-mi,设定/地点。Kumon-mi 的大小写变体；统一保持 Kumon-mi。 规范写法：Kumon-mi。 译前替换建议：Kumon-mi 的大小写变体。
+Kumon-mi High,Kumon-mi High,设定/地点。学校名；保持英文。
+Kumon-Mi High,Kumon-mi High,设定/地点。学校名大小写变体；统一保持 Kumon-mi High。 规范写法：Kumon-mi High。 译前替换建议：Kumon-mi High 的大小写变体。
+Kumon-mi Academy,Kumon-mi Academy,设定/地点。学校/机构名；保持英文。
+Kumon-Mi Academy,Kumon-mi Academy,设定/地点。学校/机构名大小写变体；统一保持 Kumon-mi Academy。 规范写法：Kumon-mi Academy。
+Kuman Mi,Kumon-mi,ASR修正/保留。ASR 误识别；统一为 Kumon-mi。 译前替换建议：Kumon-mi 的 ASR 误识别。
+Kumani,Kumon-mi,ASR修正/保留。ASR 误识别；统一为 Kumon-mi。 译前替换建议：Kumon-mi 的 ASR 误识别。
+Main Cast,Main Cast,设定/术语。游戏内/维基分类；保持英文或按上下文译为主线角色。
+Side Cast,Side Cast,设定/术语。游戏内/维基分类；保持英文或按上下文译为配角。
+Main Story,Main Story,设定/术语。游戏系统/维基分类；保持英文或按上下文译为主线剧情。
+Generic Events,Generic Events,设定/术语。游戏系统名；保持英文，必要时后接“通用事件”。
+Happy Events,Happy Events,设定/术语。游戏系统/事件类别；保持英文。
+Affection Points,Affection Points,设定/术语。游戏数值名；保持英文，必要时后接“好感点”。
+Lust Points,Lust Points,设定/术语。游戏数值名；保持英文，必要时后接“欲望点”。
+Reset,Reset,设定/术语。游戏核心概念；单数保持英文，避免误译为普通“重置”。
+Resets,Resets,设定/术语。游戏核心概念；复数保持英文，避免误译为普通“重置”。
+Apocalypse,Apocalypse,设定/术语。游戏核心事件概念；保持英文，必要时译为“Apocalypse 事件”。
+End of the World,End of the World,设定/术语。游戏核心事件概念；专名语境保持英文。
+Rooftop Apocalypse Club,Rooftop Apocalypse Club,设定/术语。游戏内小团体/称呼；保持英文。
+Rooftop Apocalypse Squad,Rooftop Apocalypse Squad,设定/术语。游戏内小团体/称呼；保持英文。
+Old District,Old District,设定/地点。游戏地点；保持英文。
+Manga Club,Manga Club,设定/术语。社团名；保持英文或译为“Manga Club”。
+Soccer Club,Soccer Club,设定/术语。社团名；保持英文或译为“Soccer Club”。
+Maid Cafe,Maid Cafe,设定/术语。地点/职业语境；保持英文或译为“女仆咖啡厅”，按句子自然度。
+Headpat system,Headpat system,设定/术语。游戏系统/玩笑奖励；保持英文。
+Head-pat mechanic,Head-pat mechanic,设定/术语。游戏系统/玩笑奖励；保持英文。
+QOL,QOL,通用缩写。quality-of-life 缩写；保持英文。
+DLC,DLC,通用缩写。游戏术语；保持英文。
+ARG,ARG,通用缩写。游戏/网络叙事术语；保持英文。
+UI,UI,通用缩写。界面术语；保持英文。
+GUI,GUI,通用缩写。界面术语；保持英文。
+VN,VN,通用缩写。visual novel 缩写；保持英文。
+VNs,VNs,通用缩写。visual novels 缩写复数；保持英文。
+visual novel,视觉小说,通用术语。通用类型词；建议译为“视觉小说”。
+visual novels,视觉小说,通用术语。通用类型词；建议译为“视觉小说”。
+dating sim,恋爱模拟,通用术语。通用类型词；建议译为“恋爱模拟”。
+dating sims,恋爱模拟,通用术语。通用类型词；建议译为“恋爱模拟”。
+eroge,成人游戏,通用术语。类型词；建议译为“成人游戏/美少女成人游戏”，按上下文。
+isekai,异世界,通用术语。类型词；建议译为“异世界”。
+sundere,傲娇,通用术语。tsundere 的 ASR/拼写变体；建议译为“傲娇”。
+tsundere,傲娇,通用术语。类型词；建议译为“傲娇”。
+DDLC,DDLC,外部作品。Doki Doki Literature Club! 缩写。
+Doki Doki Literature Club!,《心跳文学部！》,外部作品。通行中文译名《心跳文学部！》。
+Dokyoki Literature Club,Doki Doki Literature Club!,ASR修正/保留。ASR 误识别；统一为 Doki Doki Literature Club!。 译前替换建议：Doki Doki Literature Club! 的 ASR 误识别。
+Deltarune,Deltarune,外部作品。
+Deltaroon,Deltarune,ASR修正/保留。ASR 误识别；统一为 Deltarune。 译前替换建议：Deltarune 的 ASR 误识别。
+Rick and Morty,《瑞克和莫蒂》,外部作品。通行中文译名《瑞克和莫蒂》。
+Deadpool,死侍,外部角色/作品。通行中文译名死侍。
+Shrek,《怪物史莱克》,外部作品/角色。通行中文译名《怪物史莱克》。
+DreamWorks Animation,梦工厂动画,外部公司。通行中文译名梦工厂动画。
+Jesus Christ,天啊,表达。宗教/口语表达；可译为“天啊/老天”，不是角色名，按语气处理。
+Happy Ami,Happy Ami,角色。Other Characters 名称；保持英文。
+Hope,Hope,角色。Other Characters 名称；专名语境保持英文。
+John,John,角色。Other Characters 名称；专名语境保持英文。
+Noodles,Noodles,角色。Other Characters 名称；专名语境保持英文。
+Pareidolia,Pareidolia,角色。Other Characters 名称；专名语境保持英文。
+Plants,Plants,角色。Other Characters 名称；专名语境保持英文。
+Teacher,Teacher,角色。Other Characters 名称；专名语境保持英文。
+Todd the Chicken,Todd the Chicken,角色。Other Characters 名称；保持英文。
+"Onund, God of the Hole","Onund, God of the Hole",角色。Other Characters 名称；保持英文。
+"Gossamer, God of Torment","Gossamer, God of Torment",角色。Other Characters 名称；保持英文。
+Shiori,Shiori,角色。Other Characters 名称；保持英文。
+Angels,Angels,角色。Other Characters 名称；专名语境保持英文。
+"Lessons
+in Love",Lessons in Love,ASR修正/译前替换。字幕换行导致的标题断裂；统一为游戏标题。
+Celabus',Selebus',ASR修正/译前替换。开发者名所有格 ASR 误识别。
+Celibus',Selebus',ASR修正/译前替换。开发者名所有格 ASR 误识别。
+Ammy's,Ami's,ASR修正/译前替换。Ami 所有格的 ASR/口语误写。
+Ayan,Ayane,ASR修正/译前替换。Ayane 被截断的 ASR 误写；字幕中见于 “Ayan and Ami”。
+Chica's,Chika's,ASR修正/译前替换。Chika 所有格的 ASR 误写。
+Kumon Mi,Kumon-mi,ASR修正/译前替换。Kumon-mi 的无连字符变体。
+Kumon Mi High,Kumon-mi High,ASR修正/译前替换。Kumon-mi High 的无连字符变体。
+Doki Doki Literature Club,Doki Doki Literature Club!,ASR修正/译前替换。作品名补全感叹号。
+Kidopet,KinitoPET,ASR修正/译前替换。KinitoPET 的 ASR 误识别；视频中作为类比作品。
+Sayori,纱世里,外部作品角色。Doki Doki Literature Club! 角色；通行译名纱世里。
+Sori,Sayori,ASR修正/译前替换。Sayori 的 ASR 误识别；字幕上下文为 cheerful childhood friend / character file。
+Ren Py,Ren'Py,ASR修正/译前替换。视觉小说引擎名 ASR/空格变体。
+Subscribestar,SubscribeStar,ASR修正/译前替换。平台名规范大小写。
+Patrion,Patreon,ASR修正/译前替换。Patreon 的 ASR 误识别。
+dold background realization,cold background realization,ASR修正/译前替换。ASR/转写错误；语境为 “cold background realization”。
+herm dating sim,harem dating sim,ASR修正/译前替换。ASR 漏音；语境为 harem dating sim。
+harum,harem,ASR修正/译前替换。harem 的 ASR 误识别。
+goon maxing,goonmaxing,ASR修正/译前替换。网络词写法统一；按上下文可译为粗俗自慰梗。
+teer,teacher,ASR修正/译前替换。teacher 被截断的 ASR 误识别。
+uncle/teer,uncle/teacher,ASR修正/译前替换。uncle/teacher 被截断的 ASR 误识别。
+teacheder,teacher,ASR修正/译前替换。teacher 的 ASR 误识别。
+Monika,Monika,外部作品角色。Doki Doki Literature Club! 角色。
+Dan Salvato,Dan Salvato,外部作者。Doki Doki Literature Club! 作者。
+MiSide,《米塔》,外部作品。通行中文译名《米塔》。
+KinitoPET,《KinitoPET》,外部作品。暂无高度统一中文译名，保留原名并加书名号。
+The Song of Saya,《沙耶之歌》,外部作品。Saya no Uta 英文标题；通行中文译名《沙耶之歌》。
+Saya no Uta,《沙耶之歌》,外部作品。通行中文译名《沙耶之歌》。
+Maggot Baits,《Maggot Baits》,外部作品。暂无高度统一中文译名，保留原名并加书名号。
+Mogeko Castle,《Mogeko Castle》,外部作品。未找到稳定通行中文译名，保留原题并加书名号。
+Ko-fi,Ko-fi,外部平台。平台名通常保留原文。
+BYN,BYN,设定/术语。视频中指代 BYN dream sequence；保持英文缩写。
+loli,萝莉,通用术语。敏感内容术语；按上下文译为“萝莉”。
+coomers,色情成瘾者,网络词。按上下文译为“色情成瘾者/黄油受众”。
+gooner,色情成瘾者,网络词。按上下文译为“色情成瘾者”。
+goonette,女性色情成瘾者,网络词。gooner 的女性化说法。
+gyaru,辣妹,日式流行文化术语；按上下文译为“辣妹”。
+meta horror,元恐怖,类型词。按上下文译为“元恐怖”。
+fanservice,粉丝服务,通用术语。按上下文译为“粉丝服务/卖福利”。
+not safe for work,NSFW,通用术语。可译为“不宜在工作场合观看”，字幕中可保留 NSFW。
+Cooking Companions,《Cooking Companions》,外部作品。暂无高度统一中文译名，保留原名并加书名号。
+Needy Streamer Overload,《主播女孩重度依赖》,外部作品。Steam/中文圈常用译名《主播女孩重度依赖》。
+Homestuck,《Homestuck》,外部作品。中文语境通常保留原名。
+Vivy Pop,VivziePop,外部创作者名。字幕 ASR 写作 Vivy Pop；规范为 VivziePop。
+VivziePop,VivziePop,外部创作者名。通常保留原名。
+Euphoria,《euphoria》,外部作品。视觉小说标题通常保留拉丁字母并加书名号。
+Black Souls,《Black Souls》,外部作品。暂无高度统一中文译名，保留原名并加书名号。
+Google,Google,外部平台/公司。通常保留原文。
+Tik Tok,TikTok,外部平台。规范写法 TikTok。
+Reddit,Reddit,外部平台。通常保留原文。

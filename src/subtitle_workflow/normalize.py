@@ -12,9 +12,10 @@ from .models import Cue, Token
 
 @dataclass(frozen=True)
 class NormalizeOptions:
-    preferred_chars: int = 160
-    max_chars: int = 190
-    min_chars_before_split: int = 55
+    preferred_chars: int = 72
+    max_chars: int = 96
+    hard_max_chars: int = 140
+    min_chars_before_split: int = 28
     min_duration: float = 0.9
     sentence_gap_seconds: float = 1.7
 
@@ -146,7 +147,9 @@ class SubtitleNormalizer:
         if len(text) <= self.options.max_chars:
             return [tokens]
 
-        split_index = self.choose_linguistic_split_index(tokens)
+        split_index = self.choose_punctuation_split_index(tokens)
+        if split_index is None and len(text) > self.options.hard_max_chars:
+            split_index = self.choose_linguistic_split_index(tokens)
         if split_index is None:
             return [tokens]
 
@@ -155,10 +158,42 @@ class SubtitleNormalizer:
             + self.split_span_for_translation(tokens[split_index:])
         )
 
+    def choose_punctuation_split_index(self, tokens: list[Token]) -> int | None:
+        text = clean_joined_text(tokens)
+        target = min(len(text) / 2, self.options.preferred_chars)
+
+        for boundary_type in ("sentence", "clause"):
+            candidates = []
+            for split_index in range(1, len(tokens)):
+                previous_text = tokens[split_index - 1].text.strip()
+                if boundary_type == "sentence":
+                    if not is_sentence_end(previous_text):
+                        continue
+                elif not is_clause_end(previous_text):
+                    continue
+
+                left = clean_joined_text(tokens[:split_index])
+                right = clean_joined_text(tokens[split_index:])
+                if len(left) < self.options.min_chars_before_split or len(right) < self.options.min_chars_before_split:
+                    continue
+
+                score = abs(len(left) - target)
+                overflow = max(0, len(left) - self.options.hard_max_chars) + max(
+                    0,
+                    len(right) - self.options.hard_max_chars,
+                )
+                score += overflow * 10
+                candidates.append((score, split_index))
+
+            if candidates:
+                return min(candidates)[1]
+
+        return None
+
     def choose_linguistic_split_index(self, tokens: list[Token]) -> int | None:
         # DCMP、BBC、Netflix 等字幕规范都倾向于按自然语言边界断句，
-        # 而不是为了视觉均衡强行居中。这里的输出是翻译底稿，所以只在
-        # 不切开名词短语、功能词附着结构、助动词/论元结构的位置拆长 cue。
+        # 而不是为了视觉均衡强行居中。这里的输出是翻译底稿，所以会把
+        # 长句切短，但仍避开名词短语、功能词附着结构、助动词/论元结构。
         words = [token.text.strip() for token in tokens if token.text.strip()]
         if len(words) < 2:
             return None
@@ -174,7 +209,7 @@ class SubtitleNormalizer:
             right = clean_joined_text(tokens[split_index:])
             if len(left) < self.options.min_chars_before_split or len(right) < self.options.min_chars_before_split:
                 continue
-            if split_index in protected:
+            if split_index in protected and not tokens[split_index - 1].text.strip().endswith((",", ";", ":")):
                 continue
 
             score = self.boundary_score(doc, tokens, split_index, left, right, target)
@@ -233,14 +268,14 @@ class SubtitleNormalizer:
             "cop",
         }:
             return None
-        if current.dep_ in {"det", "amod", "compound", "aux", "neg"}:
+        if current.dep_ in {"det", "amod", "aux", "neg"}:
             return None
 
         score = abs(len(left) - target)
         overflow = max(0, len(left) - self.options.max_chars) + max(0, len(right) - self.options.max_chars)
         score += overflow * 12
 
-        if prev.text in {",", ";", ":"}:
+        if prev.text in {",", ";", ":"} or prev.text.rstrip().endswith((",", ";", ":")):
             score -= 90
         if current.lower_ in {"and", "but", "or", "because", "so", "although", "while", "when", "if"}:
             score -= 45
@@ -314,6 +349,12 @@ def is_sentence_end(text: str) -> bool:
     return bool(re.search(r'[.?!]["\')\]]?$', stripped))
 
 
+def is_clause_end(text: str) -> bool:
+    if not text:
+        return False
+    return bool(re.search(r'[,;:]["\')\]]?$', text.strip()))
+
+
 def protected_boundaries(doc: Doc) -> set[int]:
     protected = set()
     for chunk in doc.noun_chunks:
@@ -327,6 +368,8 @@ def protected_boundaries(doc: Doc) -> set[int]:
         if token.dep_ in {"det", "amod", "compound", "poss", "aux", "auxpass", "mark", "neg"}:
             protected.add(token.i + 1)
         if token.pos_ == "ADP":
+            protected.add(token.i + 1)
+        if token.lower_ == "out" and next_token.lower_ == "there":
             protected.add(token.i + 1)
         if token.lower_ in {"there", "as", "not", "just", "rather"}:
             protected.add(token.i + 1)
